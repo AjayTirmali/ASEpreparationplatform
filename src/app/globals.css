@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+html, body { background: #060913; color: #E2E8F0; }
+* { scrollbar-width: thin; scrollbar-color: #1E293B transparent; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: #1E293B; border-radius: 999px; }
+::selection { background: rgba(34,211,238,.3); }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(10px);} to { opacity: 1; transform: none;} }
+@keyframes pulseDot { 0%,100% { opacity: 1;} 50% { opacity: .35;} }
+.anim-fade-up { animation: fadeUp .45s cubic-bezier(.22,1,.36,1) both; }
+.anim-pulse-dot { animation: pulseDot 1.6s ease-in-out infinite; }
+.code-font { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
